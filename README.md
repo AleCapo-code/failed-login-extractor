@@ -12,7 +12,13 @@ A Python command-line tool for scanning log files, detecting authentication fail
 - JSON reporting
 - Summary statistics (per file / per IP)
 
-## Usage
+## Tech Stack
+
+- Python
+- argparse (CLI interface)
+- pathlib (file system handling)
+- re (regex pattern matching)
+- JSON (structured reporting)
 
 ### Keyword mode
 
