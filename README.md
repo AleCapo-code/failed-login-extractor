@@ -1,6 +1,6 @@
 # Failed Login Extractor 🐍
 
-A Python CLI tool that scans log files and extracts authentication failures into structured JSON reports.
+A Python command-line tool for scanning log files, detecting authentication failures, extracting IPv4 addresses, and generating structured JSON reports with summary analytics.
 
 ## Features
 
