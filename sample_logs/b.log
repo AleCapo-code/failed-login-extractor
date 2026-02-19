@@ -1,0 +1,11 @@
+[INFO] Application initialized
+[DEBUG] Loading configuration
+[WARNING] High memory usage detected
+[ERROR] Failed login attempt for service account
+[INFO] Background job started
+[error] connection timeout to database
+[SECURITY] Failed authentication for API token
+[INFO] User session created
+FAILED Payment authorization
+[INFO] Scheduled task completed
+

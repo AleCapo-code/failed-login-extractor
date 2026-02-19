@@ -1,0 +1,9 @@
+Feb 19 09:01:12 server sshd[2101]: Accepted password for user1 from 192.168.0.10 port 53211 ssh2
+Feb 19 09:02:45 server sshd[2102]: Failed password for invalid user admin from 203.0.113.5 port 42112 ssh2
+Feb 19 09:03:01 server sshd[2103]: Failed password for root from 198.51.100.23 port 42113 ssh2
+Feb 19 09:03:22 server sshd[2104]: Connection closed by 192.168.0.11
+Feb 19 09:04:10 server sudo: pam_unix(sudo:auth): authentication failure; user=user2
+Feb 19 09:05:33 server sshd[2105]: error: maximum authentication attempts exceeded for root
+Feb 19 09:06:02 server sshd[2106]: FAILED LOGIN attempt for testuser from 10.10.10.50
+Feb 19 09:06:44 server sshd[2107]: Accepted publickey for dev from 172.16.0.5 port 60234 ssh2
+
