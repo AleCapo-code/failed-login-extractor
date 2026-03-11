@@ -88,7 +88,7 @@ python3 failed_login_extractor.py --dir logs/ --auth-patterns --json-out reports
 - **Log Auditing** — run against archived logs to surface historical attack patterns
 - **SIEM Gap Coverage** — use when your SIEM drops context and you need to pivot manually (we've all been there)
 
-- ---
+---
 
 ## License
 
