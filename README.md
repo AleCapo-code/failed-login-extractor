@@ -24,6 +24,12 @@ A Python CLI tool for scanning authentication log files, detecting failed login 
 
 No external dependencies. Runs anywhere Python 3 runs.
 
+## Installation
+
+```bash
+git clone https://github.com/AleCapo-code/failed-login-extractor.git
+cd failed-login-extractor
+```
 
 ### Keyword mode
 
